@@ -24,7 +24,7 @@ Responda A ou B. Se já tiver um tema, manda junto. Ex.: "A, briga por herança"
 
 ### Modo automático
 
-Não faça mais perguntas. Use esta configuração:
+Não faça mais perguntas. Use esta configuração, trocando só o que a pessoa já tiver pedido na mensagem (ex.: "automático, visual realista"):
 
 | Item | Padrão |
 |---|---|
@@ -98,11 +98,11 @@ Veja um episódio completo em `references/exemplo.md`, se você tiver acesso ao 
 
 ## Etapa 2: ficha fixa dos personagens
 
-Esta etapa impede o rosto de mudar entre as cenas. Para cada personagem, escreva **uma descrição de 40 a 60 palavras** e nunca mais mude uma palavra dela: idade adulta, tom de pele, formato do rosto, cabelo (cor, corte, comprimento), olhos, corpo, roupa com cores exatas, sapato e 1 detalhe marcante (pinta, óculos, corrente).
+Esta etapa impede o rosto de mudar entre as cenas. Para cada personagem, escreva **uma descrição de 40 a 60 palavras** e nunca mais mude uma palavra dela: idade adulta, tom de pele, formato do rosto, cabelo (cor, corte, comprimento), olhos, corpo, roupa com cores exatas, sapato e 1 detalhe marcante (pinta, óculos, corrente). Diga a cor do cabelo e da barba sem deixar dúvida ("cabelo todo preto, sem fios brancos"), porque é o que mais muda entre as cenas.
 
 Os personagens precisam ser fáceis de separar: silhueta, cor de roupa e cabelo diferentes. Se dois conversam na mesma cena, prefira vozes bem diferentes.
 
-Gere uma **folha de referência por personagem**: a mesma pessoa de frente, em três quartos, de costas e um close do rosto, com a mesma roupa e luz neutra. Gere também **uma imagem de cada cenário, vazia**, na luz da cena.
+Gere uma **folha de referência por personagem**: a mesma pessoa de frente, em três quartos, de costas e um close do rosto, com a mesma roupa e luz neutra. Gere também **uma imagem de cada cenário, vazia**, na luz da cena, e **uma imagem do objeto símbolo**, de frente e de lado. Se o mesmo lugar aparece em duas cenas, parta da mesma imagem e mude só a luz: parede, piso e móveis continuam iguais.
 
 Confira antes de seguir: as vistas mostram a mesma pessoa? A roupa é igual? Se não, refaça a folha agora. Imagem de referência errada estraga todas as cenas.
 
@@ -112,15 +112,17 @@ No modo entrevista com 9a, mostre roteiro, folhas e cenários e **espere a aprov
 
 Gere a **cena 1 primeiro** e confira. Ela define a cara e a voz de todas. Só depois gere as outras.
 
-Em **todo** pedido de cena, anexe a folha de cada personagem que aparece e a imagem do cenário, mesmo que já tenham aparecido antes. Se o gerador aceitar áudio de referência, use uma amostra limpa de 10 a 12 s por personagem, tirada da cena 1 ou de uma voz da biblioteca.
+Em **todo** pedido de cena, anexe a folha de cada personagem que aparece, a imagem do cenário e a do objeto símbolo, quando ele estiver em cena, mesmo que já tenham aparecido antes. Se o gerador aceitar áudio de referência, use uma amostra limpa de 10 a 12 s por personagem, tirada da cena 1 ou de uma voz da biblioteca.
 
 Modelo do pedido (troque os colchetes; as falas ficam em português, uma única vez cada):
 
 ```
 Vertical 9:16 video, about 10 seconds, [visual style], cinematic lighting.
 The whole scene takes place in [scenario image]: [place, time of day, light].
-[NAME] from [reference image]: [full fixed description, word for word].
-[NAME 2] from [reference image 2]: [full fixed description, word for word].
+[NAME] from [reference image]: [full fixed description, word for word, without the age number].
+[NAME 2] from [reference image 2]: [full fixed description, word for word, without the age number].
+[OBJECT] from [object image]: same model, shape and color.
+Boxes, walls, papers and furniture have plain, blank surfaces.
 
 0-3s: [framing]. [One visible action.] [NAME] says in Brazilian Portuguese: "[exact line]"
 3-7s: [framing]. [Reaction.] [NAME 2] says in Brazilian Portuguese: "[exact line]"
@@ -133,13 +135,13 @@ Regras das cenas:
 
 - Cada plano dura uns 3 s ou mais. Até 3 planos por cena.
 - Diga o que deve aparecer. Citar algo que você não quer pode fazer aquilo surgir.
-- Texto dentro da imagem costuma sair errado. Deixe letras, títulos e legendas para a montagem.
+- Texto dentro da imagem costuma sair errado. Deixe letras, títulos e legendas para a montagem. Nome e idade do personagem no pedido às vezes viram letreiro numa caixa ou parede: na ficha usada na cena, troque o número da idade por "young", "middle-aged" ou "elderly".
 - Close no rosto na fala que machuca e silêncio de 1 s depois dela.
 - Se o gerador só fizer clipes sem fala, gere as cenas mudas e as vozes separadas, e avise a pessoa.
 
 ### Conferência de cada cena
 
-Assista ou extraia quadros e preencha: rosto igual à folha, roupa igual, fala completa e em português, voz certa em cada boca, mãos e objeto normais, sem texto estranho. Refaça **só a cena com defeito**, mudando uma coisa no pedido. No modo automático, no máximo 2 tentativas por cena; depois use a melhor e conte o defeito no final.
+Assista ou extraia quadros e preencha: rosto igual à folha, cabelo e barba da mesma cor, roupa igual, objeto símbolo do mesmo modelo, parede e móveis iguais aos da outra cena no mesmo lugar, fala completa e em português, voz certa em cada boca, mãos e objeto normais, sem texto estranho. Refaça **só a cena com defeito**, mudando uma coisa no pedido. No modo automático, no máximo 2 tentativas por cena; depois use a melhor e conte o defeito no final.
 
 ## Etapa 4: montagem
 
@@ -147,10 +149,10 @@ Se você tiver um computador na nuvem com terminal, monte com FFmpeg:
 
 1. Padronize os clipes: 720x1280, 24 fps, mesma cor e áudio 48 kHz.
 2. Junte na ordem com corte seco. Tire sobra de silêncio do começo e do fim, sem cortar palavra.
-3. Coloque a **legenda com o texto exato do roteiro**, sincronizada com a voz: 2 a 4 palavras por vez, letra grossa branca com contorno preto, entre 60% e 75% da altura da tela, palavra forte em amarelo.
+3. Coloque a **legenda com o texto exato do roteiro**, sincronizada com a voz: 2 a 4 palavras por vez, fonte extragrossa (tipo Montserrat Black ou Anton) de 60 a 70 px num vídeo de 720 de largura, branca com contorno preto de 5 px, entre 60% e 75% da altura da tela, palavra forte em amarelo.
 4. Música instrumental original ou de uso livre, bem abaixo das falas. Pare a música 1 s antes da virada.
-5. Áudio final em torno de -14 LUFS.
-6. No fim, tela preta de 1,5 s com "PARTE 2 AMANHÃ" (série) ou uma pergunta (episódio fechado).
+5. Áudio final em -14 LUFS, medido no arquivo pronto (`loudnorm` em duas passadas).
+6. No fim, 1,5 s com o último quadro desfocado e escurecido e, por cima, em letra de 90 px ou mais, "PARTE 2 AMANHÃ" (série) ou uma pergunta (episódio fechado).
 7. Exporte em MP4 H.264, yuv420p, AAC.
 
 Confira o MP4 pronto: duração, som em todas as cenas, legenda certa e nenhuma palavra cortada.

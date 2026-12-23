@@ -18,6 +18,8 @@ Feita para o **Muse (Meta AI)**. Também funciona em outros agentes que geram im
 Siga essa skill no modo automático. Tema: briga por herança.
 ```
 
+Quer com cara de gente de verdade? Peça no mesmo pedido: `modo automático, visual realista`.
+
 **Entrevista** (você escolhe história, personagens, visual, vozes e duração):
 
 ```
@@ -36,7 +38,7 @@ Leia e siga esta skill no modo automático: https://raw.githubusercontent.com/vi
 |---|---|---|
 | Perguntas | nenhuma | 9, com opções prontas |
 | Duração | 40 s, 4 cenas | 40, 60 ou 90 s |
-| Visual | animação 3D | 3D, realista, anime ou massinha |
+| Visual | animação 3D (ou o que você pedir) | 3D, realista, anime ou massinha |
 | Aprovação no meio | não | sim, antes de gerar as cenas |
 | Bom para | testar e ver resultado logo | criar a sua série |
 

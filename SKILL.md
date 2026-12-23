@@ -86,6 +86,8 @@ Regras do texto:
 - **Um objeto símbolo** (uma bicicleta, um crachá, uma marmita) aparece na primeira e na última cena.
 - No máximo **2 falas por cena de 10 s**, com até 12 palavras cada e 22 palavras somadas. Fala comprida sai atropelada.
 - Frase de gente de verdade, curta e dolorida. O personagem não explica o que sente.
+- **Sem buraco no meio:** no máximo 4 s seguidos sem fala, contando a emenda entre duas cenas. A fala da cena 3 começa cedo, enquanto o segredo aparece.
+- **A virada tem pista antes:** o que vai ser revelado (uma loja, um terreno, um anel) aparece ou é citado de leve na cena 1 ou 2.
 - Uma ação visível por cena.
 - História original. Não copie personagem, nome, fala ou enredo de novela, série, filme ou perfil que já existe.
 
@@ -121,7 +123,7 @@ Vertical 9:16 video, about 10 seconds, [visual style], cinematic lighting.
 The whole scene takes place in [scenario image]: [place, time of day, light].
 [NAME] from [reference image]: [full fixed description, word for word, without the age number].
 [NAME 2] from [reference image 2]: [full fixed description, word for word, without the age number].
-[OBJECT] from [object image]: same model, shape and color.
+[OBJECT] from [object image]: same model, shape and exact color, even in night light.
 Boxes, walls, papers and furniture have plain, blank surfaces.
 
 0-3s: [framing]. [One visible action.] [NAME] says in Brazilian Portuguese: "[exact line]"
@@ -136,6 +138,7 @@ Regras das cenas:
 - Cada plano dura uns 3 s ou mais. Até 3 planos por cena.
 - Diga o que deve aparecer. Citar algo que você não quer pode fazer aquilo surgir.
 - Texto dentro da imagem costuma sair errado. Deixe letras, títulos e legendas para a montagem. Nome e idade do personagem no pedido às vezes viram letreiro numa caixa ou parede: na ficha usada na cena, troque o número da idade por "young", "middle-aged" ou "elderly".
+- Fala com interrogação usa `asks` no lugar de `says`, para sair com tom de pergunta.
 - Close no rosto na fala que machuca e silêncio de 1 s depois dela.
 - Se o gerador só fizer clipes sem fala, gere as cenas mudas e as vozes separadas, e avise a pessoa.
 

@@ -54,7 +54,7 @@ A skill cria uma descrição fixa e uma folha de referência de cada personagem 
 
 ## Bom saber
 
-- **Limite:** gerar vídeo gasta o limite do seu plano no Muse. No grátis, comece com o modo automático, que faz só 4 cenas.
+- **Limite:** gerar vídeo gasta o limite do seu plano no Muse. Num teste no plano grátis (23/12/2026), duas novelinhas de 40 s gastaram 48% do limite da semana, e cada uma levou de 10 a 15 minutos. A Meta pode mudar esse limite.
 - **Personagens:** sempre inventados e adultos. Nada de rosto ou voz de gente real sem autorização.
 - **Ao postar:** marque que o conteúdo foi gerado por IA.
 
